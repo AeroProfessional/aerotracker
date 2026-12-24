@@ -1,159 +1,130 @@
 {
-  "2026-12-23": [
+  "2026-12-24": [
     {
-      "id": 137442,
-      "name": "Raj B",
-      "job_title": "Material Planner",
-      "employer": "Global Aerospace Logistics, Abu Dhabi, UAE",
-      "work_type": "Operations, Managment",
-      "skills": [
-        "Indian"
-      ]
-    },
-    {
-      "id": 61063,
-      "name": "Massimo Arno",
-      "job_title": "First Officer ",
-      "employer": "ENAV in Rome Ciampino Area Control",
+      "id": 113731,
+      "name": "Peerawas  Singtoroj",
+      "job_title": "A320 First Officer",
+      "employer": "Heston Airlines",
       "work_type": "Flight Deck",
       "skills": [
         "A320",
-        "BAE146",
-        "CL215T",
-        "EASA",
-        "Captain",
-        "Italian",
-        "Italy"
+        "ICAO",
+        "First Officer",
+        "Thai"
       ]
     },
     {
-      "id": 143788,
-      "name": "Synda Djeridi",
-      "job_title": "Unknown",
-      "employer": "Marriott Marquis Dubai Creek",
-      "work_type": "Cabin Crew",
+      "id": 138680,
+      "name": "Mohamed Sabry",
+      "job_title": "Senior Supply Chain Specialist",
+      "employer": "ELSEWEDY DIGITAL",
+      "work_type": "Operations, Managment",
       "skills": [
-        "VIP",
+        "Egyptian"
+      ]
+    },
+    {
+      "id": 124780,
+      "name": "Mahtew Hoan Kiri Djourobi",
+      "job_title": "Unknown",
+      "employer": "Comilog",
+      "work_type": "Engineering",
+      "skills": [
+        "Main Crew",
         "French"
       ]
     },
     {
-      "id": 126607,
-      "name": "Jessica Chalmers",
-      "job_title": "Cabin Crew",
-      "employer": "Aviation Security",
+      "id": 99985,
+      "name": "Elina Tsoy",
+      "job_title": "Unknown",
+      "employer": "Centrum Air",
       "work_type": "Cabin Crew",
       "skills": [
-        "Main Crew"
+        "Main Crew",
+        "Uzbek"
       ]
     },
     {
-      "id": 131524,
-      "name": "Anshid Shafi",
-      "job_title": "Customer Service Executive",
-      "employer": "Vietnam Airlines (Project)",
-      "work_type": "Managment",
-      "skills": [
-        "Indian"
-      ]
-    },
-    {
-      "id": 138074,
-      "name": "Zulfiqar Ashraf",
-      "job_title": "Logistics Operations Chief",
-      "employer": "Faisal Electro-Mechanical Co. Ltd",
+      "id": 139296,
+      "name": "Saad Najaf",
+      "job_title": "International Logistics Specialist",
+      "employer": "iMile Delivery",
       "work_type": "Operations, Managment",
       "skills": [
         "Pakistani"
       ]
     },
     {
-      "id": 125485,
-      "name": "Anurag Lamichhane",
-      "job_title": "Front office manager",
-      "employer": "Ganga Fuji Home",
-      "work_type": "Cabin Crew",
-      "skills": [
-        "B1",
-        "B2",
-        "Nepali"
-      ]
-    },
-    {
-      "id": 132047,
-      "name": "Sadi Karabay",
-      "job_title": "Pilot",
-      "employer": "- 24 UNITED Express | F/O",
+      "id": 53778,
+      "name": "Richard Blackwood",
+      "job_title": "SEP/MEP First Officer",
+      "employer": "T\u00f6k\u00f6l Airport",
       "work_type": "Flight Deck",
       "skills": [
-        "A380",
-        "EMB170",
-        "EMB175",
-        "EMB190",
+        "SEP / MEP",
         "ICAO",
-        "Captain",
-        "DHC-8",
-        "Australian",
-        "United States of America"
+        "First Officer",
+        "Hungarian",
+        "United Kingdom"
       ]
     },
     {
-      "id": 99262,
-      "name": "Fotini Bouri",
-      "job_title": "Lounge Agent",
-      "employer": "SKYSERV-  Macedonia Airport, Thessaloniki, Greece",
+      "id": 116904,
+      "name": "Celia Gonzalez",
+      "job_title": "Cae Initial Cabin Crewmember",
+      "employer": "The Rubber Duck Store",
       "work_type": "Cabin Crew",
       "skills": [
-        "B2",
-        "Greek"
-      ]
-    },
-    {
-      "id": 115051,
-      "name": "Ankit Nagra",
-      "job_title": "Customer Service/Salesman",
-      "employer": "Aman Garments (Shop)",
-      "work_type": "Cabin Crew",
-      "skills": [
-        "Indian"
-      ]
-    },
-    {
-      "id": 97110,
-      "name": "Carmen P\u00e9rez",
-      "job_title": "Flight attendant",
-      "employer": "Iberia Regional Air Nostrum) based in",
-      "work_type": "Cabin Crew",
-      "skills": [
-        "VIP",
+        "Main Crew",
         "Spanish"
       ]
     },
     {
-      "id": 128393,
-      "name": "Juan Manuel Yanez Monroy",
-      "job_title": "Beechjet 400 Captain",
-      "employer": "Escuela Aviation Mexico",
-      "work_type": "Flight Deck",
+      "id": 107710,
+      "name": "Levent Kara\u015f",
+      "job_title": "Quality Control Inspector",
+      "employer": "Quality Control Assurance",
+      "work_type": "Engineering",
       "skills": [
-        "ICAO",
-        "BE400 (Beechjet)",
-        "SEP / MEP",
-        "Mexican",
-        "Mexico"
+        "B2",
+        "Turkish"
       ]
     },
     {
-      "id": 85309,
-      "name": "Bert De Jonghe",
-      "job_title": "MOC engineer",
-      "employer": "Air Berlin",
-      "work_type": "Engineering",
+      "id": 80789,
+      "name": "Oleksandr Skybun",
+      "job_title": "Captain",
+      "employer": "Unknown",
+      "work_type": "Flight Deck",
       "skills": [
-        "B1",
-        "B2",
-        "Belgian"
+        "ATR42/72",
+        "Embraer",
+        "ICAO",
+        "Captain",
+        "Ukrainian"
       ]
+    },
+    {
+      "id": 138903,
+      "name": "Ahsan Arshad Chowdhry",
+      "job_title": "Flight Instructor",
+      "employer": "Senior Aviation Executive | Ex-Air Commodore",
+      "work_type": "Flight Deck",
+      "skills": [
+        "Flight instructor",
+        "ICAO",
+        "Pakistani",
+        "United Kingdom"
+      ]
+    },
+    {
+      "id": 140455,
+      "name": "Ahmed Alawadhi",
+      "job_title": "Sales & Project Management",
+      "employer": "Yemen Eye Company",
+      "work_type": "Operations, Managment",
+      "skills": []
     }
   ]
 }
