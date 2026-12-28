@@ -1,78 +1,884 @@
 {
-  "2026-12-27": [
+  "2026-12-28": [
     {
-      "id": 107009,
-      "name": "Karan Ghadge",
-      "job_title": "Unknown",
-      "employer": "Life Insurance Company",
+      "id": 142362,
+      "name": "Vishwani Anil Panicker",
+      "job_title": "A320 First Officer",
+      "employer": "Unknown",
+      "work_type": "Flight Deck",
+      "skills": [
+        "A320",
+        "ICAO",
+        "First Officer",
+        "Indian"
+      ]
+    },
+    {
+      "id": 145915,
+      "name": "Ajmal Jaseela",
+      "job_title": "Customer Trading Manager",
+      "employer": "Let's Move Together Ltd | London",
       "work_type": "Cabin Crew",
       "skills": [
         "Indian"
       ]
     },
     {
-      "id": 145548,
-      "name": "Ndimenhle Dhlodhlo",
-      "job_title": "Cabin Crew",
-      "employer": "Qatar Airways",
-      "work_type": "Cabin Crew",
+      "id": 83953,
+      "name": "Aimee White",
+      "job_title": "Unknown",
+      "employer": "The Walt Disney",
+      "work_type": "Head Office",
       "skills": [
-        "Main Crew",
-        "Zimbabwean"
+        "VIP",
+        "United Kingdom"
       ]
     },
     {
-      "id": 142792,
-      "name": "Anastasiia Kravchenko",
-      "job_title": "Engineer - Engine Shop",
-      "employer": "Airline Support Baltic",
+      "id": 126479,
+      "name": "Daniela Nefasto",
+      "job_title": "Senior Cabin Crew",
+      "employer": "Legend Airlines",
+      "work_type": "Cabin Crew",
+      "skills": [
+        "Senior / Cabin Manager",
+        "Spanish"
+      ]
+    },
+    {
+      "id": 102105,
+      "name": "Ilia Kandakov",
+      "job_title": "B737NG First Officer",
+      "employer": "Royal Air Maroc",
+      "work_type": "Flight Deck",
+      "skills": [
+        "B737-NG",
+        "ICAO",
+        "First Officer",
+        "B737NG",
+        "Russian Federation"
+      ]
+    },
+    {
+      "id": 124484,
+      "name": "Aviral Victor",
+      "job_title": "Mechanical Engineer",
+      "employer": "WSC",
       "work_type": "Engineering",
       "skills": [
-        "Ukrainian"
+        "Indian"
       ]
     },
     {
-      "id": 137356,
-      "name": "Husain Ayyad",
-      "job_title": "Accounting Lead",
-      "employer": "Azadea Group, Bahrain Dec/2025",
+      "id": 134441,
+      "name": "Kiran Gopakumar",
+      "job_title": "Operations Manager",
+      "employer": "Emirates Flight Catering",
+      "work_type": "Operations, Managment",
+      "skills": [
+        "Australian"
+      ]
+    },
+    {
+      "id": 77785,
+      "name": "Dirk-Jan Kanters",
+      "job_title": "VP Operations",
+      "employer": "BagsID International",
       "work_type": "Managment",
       "skills": [
-        "Bahraini"
+        "Dutch"
       ]
     },
     {
-      "id": 92418,
-      "name": "Nada Sallam",
-      "job_title": "Cabin crew",
-      "employer": "MALETH-AERO",
+      "id": 130775,
+      "name": "Sarah Zidan",
+      "job_title": "VIP Flight Attendant",
+      "employer": "Private Aviation",
       "work_type": "Cabin Crew",
       "skills": [
-        "Main Crew",
-        "A330",
-        "EASA",
+        "VIP",
         "Egyptian"
       ]
     },
     {
-      "id": 107428,
-      "name": "Yachna Pillay",
-      "job_title": "Flight Attendant",
-      "employer": "Yan Air",
-      "work_type": "Cabin Crew",
+      "id": 143126,
+      "name": "Peter Beaudry",
+      "job_title": "EMB170 Captain",
+      "employer": "Kaiser Air",
+      "work_type": "Flight Deck",
       "skills": [
-        "Senior / Cabin Manager",
-        "South African"
+        "EMB170",
+        "EMB175",
+        "EMB190",
+        "ICAO",
+        "Captain",
+        "Indian",
+        "United States of America"
       ]
     },
     {
-      "id": 145813,
-      "name": "Naoufal Nadil",
-      "job_title": "Multisevice",
+      "id": 115054,
+      "name": "Giancarlo  Diaz",
+      "job_title": "A320 First Officer",
+      "employer": "Jetsmart",
+      "work_type": "Flight Deck",
+      "skills": [
+        "A320",
+        "ICAO",
+        "First Officer",
+        "Peruvian"
+      ]
+    },
+    {
+      "id": 144736,
+      "name": "Hatim Eddemsiri",
+      "job_title": "Senior Cabin Crew Member",
+      "employer": "FALCON AVIATION",
+      "work_type": "Cabin Crew",
+      "skills": [
+        "Senior / Cabin Manager",
+        "Qatari"
+      ]
+    },
+    {
+      "id": 117744,
+      "name": "C\u0103t\u0103lina Dubi\u0163a",
+      "job_title": "Cabin Crew ",
+      "employer": "SkyUp Airlines",
+      "work_type": "Cabin Crew",
+      "skills": [
+        "Main Crew",
+        "Romanian"
+      ]
+    },
+    {
+      "id": 106218,
+      "name": "Igor Shinichev",
+      "job_title": "Pilot",
+      "employer": "Pobeda Airlines LLC, Aeroflot Group",
+      "work_type": "Flight Deck",
+      "skills": [
+        "B737-NG",
+        "ICAO",
+        "First Officer",
+        "B737-800",
+        "Russian Federation"
+      ]
+    },
+    {
+      "id": 131301,
+      "name": "Abdussamad Yusuf",
+      "job_title": "Pilot",
+      "employer": "National Institute for Legislative and Democratic Studies",
+      "work_type": "Flight Deck",
+      "skills": [
+        "ICAO",
+        "Nigerian"
+      ]
+    },
+    {
+      "id": 120817,
+      "name": "Violeta Serea",
+      "job_title": "Unknown",
+      "employer": "Estate Agency",
+      "work_type": "Cabin Crew",
+      "skills": [
+        "Main Crew",
+        "Romanian"
+      ]
+    },
+    {
+      "id": 82044,
+      "name": "Tony Balazs",
+      "job_title": "Unknown",
+      "employer": "Airx Jet Support Ltd",
+      "work_type": "Managment",
+      "skills": [
+        "United Kingdom"
+      ]
+    },
+    {
+      "id": 144797,
+      "name": "Ketila Paloma Ruas",
+      "job_title": "Cabin Crew",
+      "employer": "Emirates",
+      "work_type": "Cabin Crew",
+      "skills": [
+        "Spanish"
+      ]
+    },
+    {
+      "id": 145064,
+      "name": "Ahmed Ali",
+      "job_title": "Operations Team Lead",
+      "employer": "Tarabot Express | Cairo",
+      "work_type": "Cabin Crew",
+      "skills": [
+        "Egyptian"
+      ]
+    },
+    {
+      "id": 85442,
+      "name": "Saqib Zulfiqar",
+      "job_title": "Maintenance Operative",
+      "employer": "British Airways | Glasgow International Airport",
+      "work_type": "Cabin Crew",
+      "skills": [
+        "Main Crew",
+        "B1",
+        "B2"
+      ]
+    },
+    {
+      "id": 120918,
+      "name": "Muhammad Bin Ahmed",
+      "job_title": "Unknown ",
+      "employer": "Unknown",
+      "work_type": "Engineering",
+      "skills": [
+        "B1",
+        "Pakistani"
+      ]
+    },
+    {
+      "id": 132586,
+      "name": "Bilal Anwar",
+      "job_title": "Procurement Specialist",
+      "employer": "IFS GROUP OF INDUSTRIES United States",
+      "work_type": "Operations, Managment",
+      "skills": [
+        "Pakistani"
+      ]
+    },
+    {
+      "id": 144488,
+      "name": "Davide Tuti",
+      "job_title": "Chief Procurement Manager",
+      "employer": "NEOS S.P.A",
+      "work_type": "Operations, Managment",
+      "skills": [
+        "Italian"
+      ]
+    },
+    {
+      "id": 85475,
+      "name": "Sean Hickson",
+      "job_title": "B737-800 Captain",
+      "employer": "South African Airways",
+      "work_type": "Flight Deck",
+      "skills": [
+        "A320",
+        "A330",
+        "A340",
+        "B737-NG",
+        "B747-400",
+        "ICAO",
+        "First Officer",
+        "B737-800",
+        "B737NG",
+        "South African",
+        "United Kingdom"
+      ]
+    },
+    {
+      "id": 143423,
+      "name": "Marwa Abdelaal",
+      "job_title": "Unknown",
+      "employer": "Etihad Airways",
+      "work_type": "Cabin Crew",
+      "skills": [
+        "Egyptian"
+      ]
+    },
+    {
+      "id": 126643,
+      "name": "Yong Min Kia",
+      "job_title": "Unknown",
+      "employer": "GLOW Beauty Centre",
+      "work_type": "Cabin Crew",
+      "skills": [
+        "Business",
+        "Malaysian"
+      ]
+    },
+    {
+      "id": 139253,
+      "name": "Mazen Lamfon",
+      "job_title": "Aviation Security Manager",
+      "employer": "Saudia Royal Fleet SRF",
+      "work_type": "Engineering",
+      "skills": [
+        "Chinese"
+      ]
+    },
+    {
+      "id": 70879,
+      "name": "Manuel Marques",
+      "job_title": "B737NG first officer",
+      "employer": "TAP AIR PORTUGAL \u2013 LISBON",
+      "work_type": "Flight Deck",
+      "skills": [
+        "A320",
+        "B737-NG",
+        "EASA",
+        "Captain",
+        "B737NG",
+        "Portuguese",
+        "Portugal"
+      ]
+    },
+    {
+      "id": 136370,
+      "name": "Lukasz Nowaczewski",
+      "job_title": "Import/Export Manager",
+      "employer": "FedEx Group",
+      "work_type": "Operations, Managment",
+      "skills": [
+        "Brazilian"
+      ]
+    },
+    {
+      "id": 96901,
+      "name": "Young Eun  Koo",
+      "job_title": "Unknown",
+      "employer": "The Fullerton Hotel",
+      "work_type": "Cabin Crew",
+      "skills": [
+        "VIP",
+        "Australian"
+      ]
+    },
+    {
+      "id": 80830,
+      "name": "Lewis Kelly",
+      "job_title": "Unknown",
+      "employer": "Aggora Technical Ltd",
+      "work_type": "Cabin Crew",
+      "skills": [
+        "Senior / Cabin Manager",
+        "United Kingdom"
+      ]
+    },
+    {
+      "id": 113132,
+      "name": "Helina Hailu",
+      "job_title": "Operations Officer",
+      "employer": "Ethiopian Airlines",
+      "work_type": "Cabin Crew",
+      "skills": [
+        "Main Crew",
+        "Ethiopian"
+      ]
+    },
+    {
+      "id": 132173,
+      "name": "Mohammed  Alshelash",
+      "job_title": "Warehouse Operations Supervisor",
+      "employer": "Chevron -PZ Saudi Arabia",
+      "work_type": "Operations, Managment",
+      "skills": [
+        "Kuwaiti"
+      ]
+    },
+    {
+      "id": 134354,
+      "name": "Daniel Guzman",
+      "job_title": "A320 First Officer",
+      "employer": "Volaris",
+      "work_type": "Flight Deck",
+      "skills": [
+        "A320",
+        "ICAO",
+        "First Officer",
+        "Mexican"
+      ]
+    },
+    {
+      "id": 128310,
+      "name": "Muhammed Shasil",
+      "job_title": "Guest Service Associate",
+      "employer": "Holiday Inn",
+      "work_type": "Cabin Crew",
+      "skills": [
+        "Indian"
+      ]
+    },
+    {
+      "id": 120502,
+      "name": "Jeff Lane",
+      "job_title": "Director Of Operations",
+      "employer": "Omni Air Transport, Tulsa, OK -",
+      "work_type": "Cabin Crew",
+      "skills": [
+        "Nigerian"
+      ]
+    },
+    {
+      "id": 137671,
+      "name": "Muhammad Ali Saeed",
+      "job_title": "Head of Logistics (GM)",
+      "employer": "CISCOM",
+      "work_type": "Operations, Managment",
+      "skills": [
+        "Pakistani"
+      ]
+    },
+    {
+      "id": 131590,
+      "name": "Ikbal Sadiki Bair",
+      "job_title": "Unknown",
+      "employer": "Local Host",
+      "work_type": "Cabin Crew",
+      "skills": [
+        "Main Crew",
+        "Spanish"
+      ]
+    },
+    {
+      "id": 139155,
+      "name": "Thaslim Hassan Hydros",
+      "job_title": "LOGISTICS Supervisor",
+      "employer": "SAUDI ICON",
+      "work_type": "Operations, Managment",
+      "skills": [
+        "Indian"
+      ]
+    },
+    {
+      "id": 125170,
+      "name": "Andrea Bernardi",
+      "job_title": "Pilot",
+      "employer": "Present Sunrise Aviation IT.ATO.009",
+      "work_type": "Flight Deck, Operations",
+      "skills": [
+        "A320",
+        "ICAO",
+        "Italian"
+      ]
+    },
+    {
+      "id": 7903,
+      "name": "Ga\u00ebtan Berhouc",
+      "job_title": "Single cabin crew",
+      "employer": "Electra Airways",
+      "work_type": "Cabin Crew",
+      "skills": [
+        "VIP",
+        "A330",
+        "A340",
+        "B777",
+        "DASH8 Q400",
+        "French"
+      ]
+    },
+    {
+      "id": 140266,
+      "name": "Anne Norwawi",
+      "job_title": "Chief Commercial Officer",
+      "employer": "HELI NIUGINI LTD",
+      "work_type": "Operations, Managment",
+      "skills": [
+        "French"
+      ]
+    },
+    {
+      "id": 117578,
+      "name": "Nadjim Zaidi",
+      "job_title": "Unknown",
+      "employer": "Air Consulteam",
+      "work_type": "Cabin Crew",
+      "skills": [
+        "Senior / Cabin Manager",
+        "French"
+      ]
+    },
+    {
+      "id": 140052,
+      "name": "Rohan Raj",
+      "job_title": "Flight Instructor",
+      "employer": "Ltd. Baramati (M.H), Assistant Flight",
+      "work_type": "Flight Deck",
+      "skills": [
+        "Flight instructor",
+        "ICAO",
+        "Indian",
+        "India"
+      ]
+    },
+    {
+      "id": 144078,
+      "name": "Vincent  Kiplagat",
+      "job_title": "Factory Worker / Mattress Delivery Assistant",
+      "employer": "Spring Tech Industry, Dubai, UAE",
+      "work_type": "Operations, Managment",
+      "skills": [
+        "Kenyan"
+      ]
+    },
+    {
+      "id": 142345,
+      "name": "Abdelali Tabit",
+      "job_title": "King Air Captain",
+      "employer": "ERA; BEFRA Marrakech",
+      "work_type": "Flight Deck",
+      "skills": [
+        "BE30 (Kingair 300)",
+        "ICAO",
+        "Captain",
+        "French",
+        "Morocco"
+      ]
+    },
+    {
+      "id": 120525,
+      "name": "Ali Rabyizada",
+      "job_title": "Unknown",
+      "employer": "Uber",
+      "work_type": "Cabin Crew",
+      "skills": [
+        "Danish"
+      ]
+    },
+    {
+      "id": 113216,
+      "name": "C\u00e9dric  Arnac",
+      "job_title": "Captain",
+      "employer": "Danish Air Transport LT / Freelance",
+      "work_type": "Flight Deck",
+      "skills": [
+        "ATR",
+        "EASA",
+        "Captain",
+        "French",
+        "France"
+      ]
+    },
+    {
+      "id": 90824,
+      "name": "Charlie Glover",
+      "job_title": "Unknown",
+      "employer": "ADVENTURE ISLAND; STOCKVALE LTD",
+      "work_type": "Cabin Crew",
+      "skills": []
+    },
+    {
+      "id": 145219,
+      "name": "Saray Gomez Olaya",
+      "job_title": "Cabin crew",
+      "employer": "Lauda Europe",
+      "work_type": "Cabin Crew",
+      "skills": [
+        "Main Crew",
+        "Spanish"
+      ]
+    },
+    {
+      "id": 142141,
+      "name": "Allan Marega",
+      "job_title": "Caravan Captain",
+      "employer": "Chief Executive Officer in Panafrican Airways",
+      "work_type": "Managment, Head Office, Executive",
+      "skills": [
+        "ATR42",
+        "B727",
+        "B737-NG",
+        "EASA",
+        "Captain",
+        "TRI",
+        "Caravan",
+        "TRE",
+        "Kenyan"
+      ]
+    },
+    {
+      "id": 139235,
+      "name": "Rasheed Uthakkan",
+      "job_title": "Country Manager - Uae",
+      "employer": "GSR Network LLC",
+      "work_type": "Managment",
+      "skills": [
+        "Indian"
+      ]
+    },
+    {
+      "id": 117553,
+      "name": "Lily Bize",
+      "job_title": "Au pair",
+      "employer": "Passenger assisting agent",
+      "work_type": "Cabin Crew",
+      "skills": [
+        "French"
+      ]
+    },
+    {
+      "id": 144777,
+      "name": "Siham Chiki",
+      "job_title": "Cabin Crew - Private Jet",
+      "employer": "Air Ocean Maroc (AOM)",
+      "work_type": "Cabin Crew",
+      "skills": [
+        "VIP",
+        "Moroccan"
+      ]
+    },
+    {
+      "id": 137639,
+      "name": "Yogesh Bhatkar",
+      "job_title": "Sr Manager Warehouse Operations (West Zone)",
+      "employer": "Ninjacart Pvt. Ltd.",
+      "work_type": "Operations, Managment",
+      "skills": [
+        "Indian"
+      ]
+    },
+    {
+      "id": 142086,
+      "name": "Muneeb Ahmed",
+      "job_title": "Security Officer",
+      "employer": "Present Transguard group LLC . Islamabad",
+      "work_type": "Cabin Crew",
+      "skills": [
+        "Pakistani"
+      ]
+    },
+    {
+      "id": 134639,
+      "name": "Rodrigo Navarro",
+      "job_title": "CL650 First Officer",
+      "employer": "Civil Aviation Authority Luque",
+      "work_type": "Flight Deck",
+      "skills": [
+        "CL650",
+        "ICAO",
+        "First Officer",
+        "Paraguayan",
+        "Paraguay"
+      ]
+    },
+    {
+      "id": 78369,
+      "name": "Nassim Ouadah",
+      "job_title": "Turnaround Manager",
+      "employer": "Menzies Aviation, British Airways",
+      "work_type": "Managment",
+      "skills": [
+        "Algerian"
+      ]
+    },
+    {
+      "id": 53221,
+      "name": "Roxane Ewert",
+      "job_title": "Cabin Crew",
+      "employer": "Private Aviation",
+      "work_type": "Cabin Crew",
+      "skills": [
+        "Senior / Cabin Manager",
+        "German"
+      ]
+    },
+    {
+      "id": 106158,
+      "name": "Enrico Palazzi",
+      "job_title": "Continuing Airworthiness (CAMO) Manager",
+      "employer": "ASL Airlines (Ireland) Ltd",
+      "work_type": "Engineering",
+      "skills": [
+        "B1",
+        "B2",
+        "Italian"
+      ]
+    },
+    {
+      "id": 143577,
+      "name": "Aya Hazime",
+      "job_title": "Unknown",
+      "employer": "Lebanese Air Transport | Beirut",
+      "work_type": "Cabin Crew",
+      "skills": [
+        "VIP",
+        "French"
+      ]
+    },
+    {
+      "id": 139309,
+      "name": "Ahmed Abdelmoneim",
+      "job_title": "Chief Operating Officer (COO)",
+      "employer": "Almandarah Al Arabia",
+      "work_type": "Operations, Managment",
+      "skills": [
+        "Egyptian"
+      ]
+    },
+    {
+      "id": 144562,
+      "name": "Jasmine Ouamrane",
+      "job_title": "Unknown",
+      "employer": "POINT B | FAST-FOOD RESTAURANT",
+      "work_type": "Cabin Crew",
+      "skills": [
+        "Main Crew",
+        "French"
+      ]
+    },
+    {
+      "id": 92439,
+      "name": "Farid Khalimov",
+      "job_title": "Pilot",
+      "employer": "GLOBUS AIRLINES",
+      "work_type": "Flight Deck",
+      "skills": [
+        "B737-NG",
+        "B747-400",
+        "ICAO",
+        "First Officer",
+        "B737-800",
+        "B737NG",
+        "Tajik",
+        "Tajikistan"
+      ]
+    },
+    {
+      "id": 30666,
+      "name": "Uthpala Malwatta",
+      "job_title": "B1 Engineer A340-300",
+      "employer": "Surinam Airways",
+      "work_type": "Engineering",
+      "skills": [
+        "B1",
+        "Sri Lankan"
+      ]
+    },
+    {
+      "id": 78805,
+      "name": "Serena Copeland",
+      "job_title": "Unknown",
+      "employer": "BA CityFlyer",
+      "work_type": "Cabin Crew",
+      "skills": [
+        "Main Crew",
+        "United Kingdom"
+      ]
+    },
+    {
+      "id": 124509,
+      "name": "Igor Leiva Kossatikoff",
+      "job_title": "Pilot",
+      "employer": "ACADEMIA DE INDUCCI\u00d3N A AEROL\u00cdNEAS - FAST TRACK",
+      "work_type": "Flight Deck",
+      "skills": [
+        "A320",
+        "B757",
+        "B787",
+        "ICAO",
+        "Colombian",
+        "United Kingdom"
+      ]
+    },
+    {
+      "id": 134294,
+      "name": "Hamza  Malik",
+      "job_title": "Unknown",
+      "employer": "Geospatial Analysis",
+      "work_type": "Head Office",
+      "skills": []
+    },
+    {
+      "id": 115561,
+      "name": "Adam Rowicki",
+      "job_title": "Captain",
+      "employer": "Armament Aviation Safety Engineering",
+      "work_type": "Flight Deck",
+      "skills": [
+        "B737-NG",
+        "EASA",
+        "Captain",
+        "Polish",
+        "Poland"
+      ]
+    },
+    {
+      "id": 127816,
+      "name": "Akram Houssem Eddine  Rehail",
+      "job_title": "Cabin Crew ",
+      "employer": "Passionate about aviation and hospitality",
+      "work_type": "Cabin Crew",
+      "skills": []
+    },
+    {
+      "id": 117960,
+      "name": "Daniela  Jimenez Lozano",
+      "job_title": "Crew Member",
+      "employer": "McDonald's Restaurant",
+      "work_type": "Cabin Crew",
+      "skills": [
+        "Main Crew",
+        "Spanish"
+      ]
+    },
+    {
+      "id": 133883,
+      "name": "Avik  Kundu",
+      "job_title": "Store Manager",
+      "employer": "Blinkit",
+      "work_type": "Cabin Crew",
+      "skills": [
+        "Indian"
+      ]
+    },
+    {
+      "id": 78040,
+      "name": "Cheuk Hei Chan",
+      "job_title": "Editor",
+      "employer": "Cathay Pacific Airways",
+      "work_type": "Managment",
+      "skills": [
+        "Hong Konger"
+      ]
+    },
+    {
+      "id": 104603,
+      "name": "Alexandru Andries",
+      "job_title": "Senior Cabin Crew",
+      "employer": "SmartLynx Airlines Latvia",
+      "work_type": "Cabin Crew",
+      "skills": [
+        "Senior / Cabin Manager",
+        "Italian"
+      ]
+    },
+    {
+      "id": 74312,
+      "name": "Zwelibanzi Bonolo Myeza",
+      "job_title": "Training Instructor/Flight Operations Personnel",
+      "employer": "General Aviation Part 91",
+      "work_type": "Flight Deck",
+      "skills": [
+        "ICAO",
+        "First Officer",
+        "South African",
+        "South Africa"
+      ]
+    },
+    {
+      "id": 131979,
+      "name": "Ngoc Tuong Vy Pham",
+      "job_title": "Cabin Crew",
+      "employer": "Kuwait Airways (11/2023 -",
+      "work_type": "Cabin Crew",
+      "skills": [
+        "Main Crew",
+        "Vietnamese"
+      ]
+    },
+    {
+      "id": 132127,
+      "name": "Ones Mejri",
+      "job_title": "Reception and Customer Assistance",
       "employer": "Unknown",
       "work_type": "Cabin Crew",
       "skills": [
-        "Main Crew"
+        "Main Crew",
+        "Tunisian"
       ]
     }
   ]
